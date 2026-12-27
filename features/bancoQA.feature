@@ -1,5 +1,5 @@
 # language: pt
-@desafio
+@desafio1
 Funcionalidade: Depósito no Banco QA
   Como aluno da academia
   Quero realizar um depósito válido na minha conta
